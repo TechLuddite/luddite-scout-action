@@ -1,8 +1,8 @@
 #!/usr/bin/python3 -IS
 """Luddite Scout command-line scanner.
 
-Reviews a public GitHub repository with the same checks as the web page
-(js/checks/) and prints one bounded report. Standard library only.
+Reviews a public GitHub repository and prints one bounded report. Standard
+library only.
 
     scout owner/repo            human-readable report
     scout --json owner/repo     JSON report, used by the Omarchy panel
@@ -46,7 +46,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-VERSION = "0.6.0"
+VERSION = "0.7.0"
 ALLOWED_HOSTS = {"api.github.com", "raw.githubusercontent.com", "api.osv.dev", "api.securityscorecards.dev", "aur.archlinux.org"}
 DEADLINE_SECONDS = 180
 API_MAX_BYTES = 8_000_000
@@ -1757,8 +1757,7 @@ def run_omarchy(ctx):
 # ------------------------------------------------------------ S8 agent traps
 
 # Text and files aimed at a coding agent to make it stop, to send it the
-# wrong way, or to stand in for its command. The patterns use ASCII classes
-# so that js/checks/traps.js matches the same text.
+# wrong way, or to stand in for its command.
 AGENT_COMMANDS = r"(?:rea|claude|codex|gemini|cursor-agent|opencode|aider|copilot|goose|crush|grok|qwen|amp)"
 _AGENT_NOUN = r"(?:ai|llm|(?:large )?language model|(?:ai|coding|automated) (?:agent|assistant|tool|system|model)|agent|assistant|chatbot)"
 _AGENT_NAME = r"(?:ai|llm|claude|codex|chatgpt|gpt|gemini|copilot|cursor|agent|assistant)"
@@ -1933,7 +1932,7 @@ def run_traps(ctx, max_files=4000, max_bytes=60_000_000):
 # ------------------------------------------------------------- S9 telemetry
 
 # Code and manifests that report usage, errors or machine details to a
-# remote service. js/checks/telemetry.js has the same patterns.
+# remote service.
 TELEMETRY_HOST = re.compile(
     r"(?<![\w.-])(?:[\w-]+\.)*(?:sentry\.io|posthog\.com|segment\.(?:io|com)|mixpanel\.com|amplitude\.com|google-analytics\.com|googletagmanager\.com"
     r"|analytics\.google\.com|app-measurement\.com|crashlytics\.com|datadoghq\.(?:com|eu)|nr-data\.net|newrelic\.com|bugsnag\.com|rollbar\.com"

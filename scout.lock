@@ -1,4 +1,4 @@
 # bin/scout from TechLuddite/Luddite-Scout, vendored into this action.
 # check-vendor.sh refuses any bytes that do not match this commit and hash.
-commit=e1bc8e8a80a58f7cbb03065928b99b5690489719
-sha256=1e0912153f8bf4ee2095a5e0549da635ecbf7ffad9b32444be6ba6dee8d9915f
+commit=ffcd0a1356ff5220c6437687cce477be167c813f
+sha256=fa5e776e998654d8ab0e7ff0f90574b5a2153f72f7d03665f97d5e8062c0bbfa

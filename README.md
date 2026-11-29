@@ -83,7 +83,7 @@ Some findings are inherent to what a repository does. A plugin whose purpose is 
 - A skipped or partly covered check still fails under `fail-on-incomplete`.
 - The file is read as data: at most 64 KiB and 200 entries, a regular file inside the scanned directory with no symlink in its path, and no keys other than these three. Anything else is a usage error, exit 2.
 
-Only this action reads the file. `bin/scout` and the Luddite Scout website ignore it, so somebody scanning your repository sees every finding. On a pull request the file comes from the pull request head, so a change to it is part of the diff under review. Read that change as closely as a change to the workflow itself.
+Only this action reads the file. `bin/scout` run on its own ignores it, so somebody scanning your repository sees every finding. On a pull request the file comes from the pull request head, so a change to it is part of the diff under review. Read that change as closely as a change to the workflow itself.
 
 ## What it checks
 
